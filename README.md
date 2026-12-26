@@ -4,6 +4,8 @@ This repository contains the five Python projects I completed for the **freeCode
 
 ## Python Developer Certification
 
+[![freeCodeCamp Python Developer Certification](freecodecamp-python-certificate.jpg)](https://www.freecodecamp.org/certification/fcc-2ba48490-5cde-47f8-8c1d-39bfb3d0aed2/python-v9)
+
 - **Certificate Holder:** linsichen
 - **Date Issued:** October 3, 2026
 - **Certificate Verification:** [View my freeCodeCamp certificate](https://www.freecodecamp.org/certification/fcc-2ba48490-5cde-47f8-8c1d-39bfb3d0aed2/python-v9)
